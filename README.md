@@ -1,4 +1,4 @@
-<img src="https://svg-banners.vercel.app/api?type=glitch&text1=Claudio%20Surya&width=900&height=220" width="100%" alt="Claudio Surya">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:14308f,60:2f78e0,100:a5dcf8&text=Claudio%20Surya&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Laravel%20%E2%80%A2%20Vue%20%E2%80%A2%20Python&descSize=18&descAlignY=57" width="100%" alt="Claudio Surya: Laravel, Vue, Python">
 
 Fullstack programmer from Bali 🌴 I build web systems with Laravel and Vue, and write Python on the side. Most of my code lives in private repos. (⌐■_■)
 
